@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang = "pt-BR">
+
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+
+    <meta name = "description" content = "PsychCare - Clínica especializada em saúde mental, psicologia e psiquiatria. Cuide da sua saúde emocional com profissionais especializados.">
+
+    <meta name = "author" content = "PsychCare">
+
+    <title>PsychCare | Clínica de Saúde Mental</title>
+
+    <link rel = "icon" type = "image/png" href = "images/favicon.png">
+</head>
+
+<body>
+    <header>
+        <div>
+            <a href = "#inicio">
+                <h1>PsychCare</h1>
+            </a>
+            <p>Clínica de Saúde Mental</p>
+        </div>
+
+        <!-- NAVEGAÇÃO PRINCIPAL -->
+        <nav aria-label = "Navegação principal">
+            <ul>
+                <li><a href = "#inicio">Início</a></li>
+                <li><a href = "#sobre">Sobre nós</a></li>
+                <li><a href = "#especialidades">Especialidades</a></li>
+                <li><a href = "#profissionais">Profissionais</a></li>
+                <li><a href = "#agendamento">Agendamento</a></li>
+                <li><a href = "#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id = "inicio">
+
+            <h2>Cuide da sua saúde mental.</h2>
+
+            <p>
+                Sua saúde emocional merece atenção, acolhimento e cuidado.
+                Na PsychCare, oferecemos acompanhamento especializado
+                para ajudar você a alcançar uma melhor qualidade de vida.
+            </p>
+
+            <a href = "#agendamento">Agende sua consulta</a>
+
+            <a href = "#sobre">Conheça nossa clínica</a>
+
+        </section>
+
+        <section id = "sobre">
+
+            <h2>Sobre a PsychCare</h2>
+
+            <p>
+                A PsychCare é uma clínica dedicada à promoção da saúde mental,
+                oferecendo atendimento especializado em psicologia e psiquiatria.
+            </p>
+
+            <p>
+                Nosso compromisso é proporcionar um ambiente acolhedor,
+                ético e profissional, respeitando a individualidade de cada paciente.
+            </p>
+
+            <h3>Nossa missão</h3>
+            <p>
+                Promover saúde mental, bem-estar e qualidade de vida
+                por meio de um atendimento humanizado.
+            </p>
+
+            <h3>Nossa visão</h3>
+            <p>
+                Ser referência em atendimento e cuidado em saúde mental.
+            </p>
+
+            <h3>Nossos valores</h3>
+            <ul>
+                <li>Ética profissional</li>
+                <li>Empatia e acolhimento</li>
+                <li>Respeito à individualidade</li>
+                <li>Confidencialidade</li>
+                <li>Compromisso com o paciente</li>
+            </ul>
+
+        </section>
+
+
+        <!-- ESPECIALIDADES -->
+        <section id = "especialidades">
+            <h2>Nossas especialidades</h2>
+
+            <p>
+                Conheça as áreas de atendimento disponíveis na PsychCare.
+            </p>
+
+            <article>
+                <h3>Psicologia</h3>
+                <p>
+                    Acompanhamento psicológico voltado ao autoconhecimento,
+                    desenvolvimento pessoal e bem-estar emocional.
+                </p>
+            </article>
+
+            <article>
+                <h3>Psiquiatria</h3>
+                <p>
+                    Avaliação, diagnóstico e acompanhamento médico
+                    especializado em saúde mental.
+                </p>
+            </article>
+
+            <article>
+                <h3>Psicoterapia</h3>
+                <p>
+                    Atendimento terapêutico individualizado,
+                    respeitando as necessidades de cada paciente.
+                </p>
+            </article>
+        </section>
+
+
+        <!-- PROFISSIONAIS -->
+        <section id = "profissionais">
+            <h2>Nossos profissionais</h2>
+
+            <p>
+                Conheça os profissionais responsáveis pelo cuidado
+                e acompanhamento dos nossos pacientes.
+            </p>
+
+            <article>
+                <h3>Nome do profissional</h3>
+                <p>Psicólogo(a):</p>
+                <p>CRP: Número de registro</p>
+                <p>Especialidade: Psicologia Clínica</p>
+            </article>
+
+            <article>
+                <h3>Nome do profissional</h3>
+                <p>Médico(a) Psiquiatra:</p>
+                <p>CRM: Número de registro</p>
+                <p>Especialidade: Psiquiatria</p>
+            </article>
+        </section>
+
+        <section id = "agendamento">
+            <h2>Agende sua consulta</h2>
+
+            <p>
+                Dê o primeiro passo em direção ao seu bem-estar.
+                Preencha as informações abaixo para solicitar
+                um agendamento.
+            </p>
+
+            <form action = "#" method = "post">
+                <fieldset>
+                    <legend>Informações pessoais</legend>
+
+                    <label for = "nome">Nome completo:</label>
+                    <input type = "text" id = "nome" name = "nome" autocomplete = "name" required>
+
+                    <label for = "email">E-mail:</label>
+                    <input type ="email" id = "email" name = "email" autocomplete = "email" required>
+ 
+                    <label for = "telefone">Telefone:</label>
+                    <input type = "tel" id = "telefone" name = "telefone" autocomplete = "tel" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Informações da consulta</legend>
+
+                    <label for = "especialidade">Especialidade:</label>
+
+                    <select id = "especialidade" name = "especialidade" required>
+                        <option value = "">Selecione uma especialidade</option>
+                        <option value = "psicologia">Psicologia</option>
+                        <option value = "psiquiatria">Psiquiatria</option>
+                        <option value = "psicoterapia">Psicoterapia</option>
+                    </select>
+
+                    <label for = "data">Data desejada:</label>
+                    <input type = "date" id = "data" name = "data" required>
+
+                    <label for = "periodo">Período:</label>
+
+                    <select id = "periodo" name = "periodo" required>
+                        <option value = "">Selecione um período</option>
+                        <option value = "manha">Manhã</option>
+                        <option value = "tarde">Tarde</option>
+                        <option value = "noite">Noite</option>
+                    </select>
+
+                    <label for = "modalidade">Modalidade:</label>
+
+                    <select id = "modalidade" name = "modalidade" required>
+                        <option value = "">Selecione uma modalidade</option>
+                        <option value = "presencial">Presencial</option>
+                        <option value = "online">Online</option>
+                    </select>
+                </fieldset>
+
+                <button type = "submit">Solicitar agendamento</button>
+
+            </form>
+        </section>
+
+        <section id = "faq">
+            <h2>Perguntas frequentes</h2>
+
+            <details>
+                <summary>Como posso agendar uma consulta?</summary>
+                <p>
+                    Você pode solicitar um agendamento pelo formulário
+                    disponível em nosso site.
+                </p>
+            </details>
+
+            <details>
+                <summary>A clínica oferece atendimento online?</summary>
+                <p>
+                    Consulte nossa equipe para verificar
+                    a disponibilidade de atendimento online.
+                </p>
+            </details>
+
+            <details>
+                <summary>Como funciona a primeira consulta?</summary>
+                <p>
+                    O primeiro atendimento é destinado à compreensão
+                    das necessidades do paciente e ao planejamento
+                    do acompanhamento adequado.
+                </p>
+            </details>
+
+            <details>
+                <summary>As informações dos pacientes são confidenciais?</summary>
+                <p>
+                    Sim. As informações são tratadas conforme
+                    as normas de confidencialidade e proteção de dados aplicáveis.
+                </p>
+            </details>
+        </section>
+
+        <section id = "contato">
+            <h2>Entre em contato</h2>
+
+            <p>
+                Estamos disponíveis para esclarecer suas dúvidas
+                e fornecer informações sobre nossos serviços.
+            </p>
+
+            <address>
+
+                <p>E-mail: contato@psychcare.com.br</p>
+
+                <p>Telefone: (00) 00000-0000</p>
+
+                <p>Endereço: Endereço da clínica</p>
+
+                <p>Horário de atendimento: Segunda a sexta-feira</p>
+
+            </address>
+
+            <h3>Envie uma mensagem</h3>
+
+            <form action = "#" method = "post">
+                <label for = "contato-nome">Nome:</label>
+                <input type = "text" id = "contato-nome" name = "nome" required>
+
+                <label for = "contato-email">E-mail:</label>
+                <input type = "email" id = "contato-email" name = "email" required>
+
+                <label for = "assunto">Assunto:</label>
+                <input type = "text" id = "assunto" name = "assunto" required>
+
+                <label for = "mensagem">Mensagem:</label>
+                <textarea id = "mensagem" name = "mensagem" rows = "6" required></textarea>
+
+                <button type = "submit">Enviar mensagem</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div>
+            <h2>PsychCare</h2>
+            <p>Clínica de Saúde Mental</p>
+            <p>Cuidar da mente é cuidar da vida.</p>
+        </div>
+
+        <nav aria-label = "Navegação do rodapé">
+            <h3>Links úteis</h3>
+
+            <ul>
+                <li><a href = "#inicio">Início</a></li>
+                <li><a href = "#sobre">Sobre nós</a></li>
+                <li><a href = "#especialidades">Especialidades</a></li>
+                <li><a href = "#profissionais">Profissionais</a></li>
+                <li><a href = "#agendamento">Agendamento</a></li>
+                <li><a href = "#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div>
+            <h3>Informações legais</h3>
+
+            <ul>
+                <li><a href = "#politica-privacidade">Política de Privacidade</a></li>
+                <li><a href = "#termos-uso">Termos de Uso</a></li>
+                <li><a href = "#lgpd">Proteção de Dados</a></li>
+            </ul>
+        </div>
+
+        <div id = "politica-privacidade">
+            <h3>Privacidade</h3>
+            <p>
+                Respeitamos a privacidade e a confidencialidade
+                das informações de nossos pacientes.
+            </p>
+        </div>
+
+        <div>
+            <p>
+                &copy; 2026 PsychCare.
+                Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
